@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-10 11:52">
+<yml_catalog date="2026-12-10 12:52">
 <shop>
 <offers>
 <offer id="01-ФБС-РАУ-АП-НОВ-1000-РАВ">
@@ -3554,7 +3554,7 @@
 </offer>
 <offer id="ДАВИЛКА-ЧЕСН-МЕТАЛЛ-GARLIC-1ШТ-РАВ">
 <outlets>
-<outlet instock="300" warehouse_name="FBS"/>
+<outlet instock="0" warehouse_name="FBS"/>
 </outlets>
 </offer>
 <offer id="ГОРЕЛКА-ГАЗ-БЕЛ-1ШТ-РАВ">
@@ -3679,7 +3679,7 @@
 </offer>
 <offer id="ДАВИЛКА-ЧЕСН-МЕТАЛЛ-GARLIC-1ШТ-САЛ">
 <outlets>
-<outlet instock="300" warehouse_name="FBS-SAL"/>
+<outlet instock="0" warehouse_name="FBS-SAL"/>
 </outlets>
 </offer>
 <offer id="ГОРЕЛКА-ГАЗ-БЕЛ-1ШТ-САЛ">
@@ -3804,7 +3804,7 @@
 </offer>
 <offer id="ДАВИЛКА-ЧЕСН-МЕТАЛЛ-GARLIC-1ШТ-ПДА">
 <outlets>
-<outlet instock="300" warehouse_name="FBS-PDA"/>
+<outlet instock="0" warehouse_name="FBS-PDA"/>
 </outlets>
 </offer>
 <offer id="ГОРЕЛКА-ГАЗ-БЕЛ-1ШТ-ПДА">
